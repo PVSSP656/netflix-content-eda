@@ -58,10 +58,10 @@ netflix-eda/
 ## How to Run
 
 ```bash
-git clone <https://github.com/PVSSP656/netflix-content-eda.git>
-cd netflix-eda
+git clone https://github.com/PVSSP656/netflix-content-eda.git
+cd netflix-content-eda
 pip install pandas numpy matplotlib seaborn
-jupyter notebook notebook.ipynb
+jupyter notebook kaggle_dataset_cleaned.ipynb
 ```
 
 ## Limitations & Next Steps
